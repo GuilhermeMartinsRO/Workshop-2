@@ -13,7 +13,7 @@ Total arrecadado: deve somar o valor final de todos os inscritos confirmados e a
 
 ## Histórico das correções
 
-As Issues estão fechadas. Abra os links abaixo para ver o relato, os comentários e a linha do tempo de cada defeito; os Pull Requests mostram a alteração correspondente.
+Se apenas acessar o github não vai conseguir visualizar, porém com os links abaixo, ficam acessíveis
 
 | Defeito | Issue | Pull Request |
 | --- | --- | --- |
@@ -23,4 +23,4 @@ As Issues estão fechadas. Abra os links abaixo para ver o relato, os comentári
 
 [Quadro do Workshop 2](https://github.com/users/GuilhermeMartinsRO/projects/1) com as três Issues em **Done**.
 
-Para conferir as regras corrigidas, execute `node --test tests/app.test.js` (Node.js necessário).
+Pode ser que "Projects" demore para renderizar as issues
