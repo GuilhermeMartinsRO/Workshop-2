@@ -50,3 +50,13 @@ test('aplica desconto de 20% somente a estudantes', () => {
   assert.match(itens[1], /R\$\s*100,00/);
   assert.equal(app.elementos.get('total-inscritos').textContent, 2);
 });
+
+test('atualiza o total arrecadado a cada inscrição confirmada', () => {
+  const app = criarAplicacao();
+  app.cadastrar('Ana', 20);
+  assert.match(app.elementos.get('total-arrecadado').textContent, /R\$\s*100,00/);
+  app.cadastrar('Bruno', 20, true);
+  assert.match(app.elementos.get('total-arrecadado').textContent, /R\$\s*180,00/);
+  app.cadastrar('Carla', 15);
+  assert.match(app.elementos.get('total-arrecadado').textContent, /R\$\s*180,00/);
+});
